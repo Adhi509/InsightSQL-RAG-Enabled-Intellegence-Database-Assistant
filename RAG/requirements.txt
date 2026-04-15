@@ -1,0 +1,11 @@
+# InsightSQL — Python dependencies
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.35.0
+sqlalchemy>=2.0.0
+pandas>=2.0.0
+plotly>=5.18.0
+
+# Optional — enables AI-powered SQL for complex/free-form queries
+# Set ANTHROPIC_API_KEY env variable to activate in sidebar
+anthropic>=0.25.0
